@@ -3,6 +3,7 @@
 # Reference:
 # https://www.commandlinefu.com/commands/view/9701/convert-youtube-videos-to-mp3
 yt-dlp \
+  --js-runtimes node \
   -o "%(title)s-%(id)s.%(ext)s" \
   --extract-audio \
   --audio-format mp3 $@
